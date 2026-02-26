@@ -4471,3 +4471,12 @@ td:last-child {
     background: rgba(0, 0, 0, 0.4);
     color: white;
 }
+
+.entry__info {
+    display: flex;
+    flex-direction: column; /* ini yang membuatnya vertikal */
+}
+
+.entry__title {
+    margin-bottom: 5px;
+}
